@@ -1,0 +1,656 @@
+﻿seller_id,joined_at,region,seller_tier,rating,primary_category,status
+S00001,2024-05-24 12:31:03,Saint Petersburg,standard,4.06,auto,active
+S00002,2023-10-13 02:32:59,Saint Petersburg,basic,4.94,beauty,blocked
+S00003,2023-05-13 20:04:08,Saint Petersburg,basic,4.16,home,active
+S00004,2024-09-23 10:58:15,Novosibirsk,standard,4.35,kids,active
+S00005,2024-08-15 00:52:15,Moscow,standard,4.2,auto,active
+S00006,2022-03-25 00:53:15,Yekaterinburg,basic,4.19,sports,active
+S00007,2024-11-24 20:36:35,Yekaterinburg,basic,4.27,beauty,active
+S00008,2022-12-08 12:49:16,Novosibirsk,premium,4.4,electronics,active
+S00009,2024-08-30 15:18:39,Other,premium,4.31,beauty,active
+S00010,2023-09-24 06:46:14,Yekaterinburg,standard,4.91,kids,active
+S00011,2024-01-04 04:29:00,Novosibirsk,standard,4.63,home,active
+S00012,2022-03-26 08:06:45,Saint Petersburg,standard,4.89,kids,active
+S00013,2022-12-18 11:36:57,Novosibirsk,basic,4.5,kids,active
+S00014,2024-12-13 09:36:31,Yekaterinburg,standard,4.78,fashion,active
+S00015,2024-04-02 00:53:44,Novosibirsk,basic,4.83,auto,active
+S00016,2024-11-30 03:56:50,Kazan,basic,4.9,sports,active
+S00017,2023-04-22 13:26:50,Yekaterinburg,basic,4.81,kids,active
+S00018,2023-11-15 00:16:49,Kazan,basic,4.43,electronics,active
+S00019,2023-02-21 20:43:02,Moscow,standard,4.77,beauty,active
+S00020,2022-10-04 16:16:50,Yekaterinburg,basic,5.0,sports,active
+S00021,2024-08-07 17:28:58,Yekaterinburg,standard,4.29,electronics,active
+S00022,2024-06-08 20:17:22,Kazan,premium,4.82,auto,active
+S00023,2024-07-06 06:23:12,Yekaterinburg,basic,4.59,kids,active
+S00024,2022-05-29 00:50:44,Kazan,basic,4.53,home,active
+S00025,2023-10-10 20:37:23,Saint Petersburg,basic,4.1,fashion,active
+S00026,2023-01-19 09:26:12,Saint Petersburg,standard,,sports,active
+S00027,2022-05-03 05:58:09,Yekaterinburg,basic,3.79,sports,active
+S00028,2022-04-10 00:09:11,Moscow,basic,4.65,kids,active
+S00029,2022-02-26 17:42:57,Novosibirsk,standard,4.11,electronics,active
+S00030,2022-02-19 18:26:00,Moscow,basic,4.88,electronics,active
+S00031,2024-09-06 07:08:18,Other,premium,4.13,auto,blocked
+S00032,2023-08-14 18:19:09,Moscow,basic,4.51,electronics,active
+S00033,2024-03-05 11:45:38,Yekaterinburg,premium,4.24,fashion,active
+S00034,2023-09-12 00:30:20,Other,basic,3.98,beauty,active
+S00035,2023-08-20 13:46:30,Moscow,premium,4.89,home,active
+S00036,2022-11-17 03:29:16,Moscow,standard,4.75,fashion,active
+S00037,2024-06-24 03:48:51,Saint Petersburg,basic,5.0,beauty,active
+S00038,2023-02-09 01:54:53,Kazan,basic,4.45,fashion,active
+S00039,2024-02-23 15:17:50,Moscow,basic,4.77,fashion,active
+S00040,2024-07-09 07:21:10,Yekaterinburg,standard,4.89,sports,active
+S00041,2022-03-25 23:14:08,Yekaterinburg,basic,4.48,home,active
+S00042,2022-05-07 16:05:37,Novosibirsk,basic,4.04,fashion,paused
+S00043,2023-10-03 18:33:59,Saint Petersburg,premium,4.0,beauty,active
+S00044,2024-01-22 22:25:02,Novosibirsk,premium,4.13,sports,active
+S00045,2023-04-04 08:52:27,Kazan,standard,4.84,electronics,active
+S00046,2024-08-26 18:15:43,Saint Petersburg,basic,4.3,fashion,active
+S00047,2023-02-03 19:41:15,Yekaterinburg,premium,3.97,electronics,active
+S00048,2024-11-23 01:53:52,Other,basic,4.66,auto,blocked
+S00049,2022-12-24 00:15:00,Moscow,standard,4.11,home,active
+S00050,2022-12-05 00:00:53,Kazan,basic,4.48,auto,active
+S00051,2024-02-12 02:17:39,Novosibirsk,standard,4.44,electronics,active
+S00052,2023-11-12 04:26:28,Saint Petersburg,standard,4.41,beauty,active
+S00053,2023-10-11 09:13:47,Saint Petersburg,standard,4.86,auto,paused
+S00054,2022-02-15 05:37:35,Moscow,basic,4.63,fashion,active
+S00055,2022-06-25 15:57:36,Other,basic,4.59,beauty,active
+S00056,2024-05-10 19:09:24,Novosibirsk,premium,4.67,auto,active
+S00057,2022-02-24 06:58:59,Saint Petersburg,basic,4.15,electronics,active
+S00058,2022-06-22 17:49:16,Novosibirsk,basic,4.46,home,active
+S00059,2022-11-12 05:46:07,Saint Petersburg,standard,4.15,electronics,active
+S00060,2024-02-25 00:23:51,Saint Petersburg,basic,4.39,auto,active
+S00061,2022-11-30 11:57:22,Yekaterinburg,standard,4.44,electronics,active
+S00062,2023-11-29 15:40:56,Novosibirsk,basic,4.57,fashion,active
+S00063,2024-07-23 16:08:24,Yekaterinburg,premium,4.58,home,paused
+S00064,2023-01-08 12:38:59,Novosibirsk,standard,4.41,sports,active
+S00065,2022-01-02 05:44:56,Kazan,standard,4.98,beauty,active
+S00066,2024-04-30 12:02:06,Saint Petersburg,standard,3.95,home,active
+S00067,2024-04-14 21:32:21,Kazan,basic,4.8,home,active
+S00068,2024-05-14 08:08:06,Moscow,basic,4.28,fashion,active
+S00069,2022-05-14 04:11:52,Moscow,basic,4.02,electronics,active
+S00070,2022-07-06 18:51:17,Novosibirsk,standard,4.31,fashion,blocked
+S00071,2023-12-17 09:25:08,Saint Petersburg,standard,4.48,kids,active
+S00072,2024-03-20 08:18:43,Other,standard,4.02,home,active
+S00073,2024-09-29 12:01:10,Yekaterinburg,basic,4.64,fashion,active
+S00074,2023-12-14 20:44:39,Other,basic,4.47,fashion,active
+S00075,2022-10-01 15:21:31,Other,standard,4.85,sports,active
+S00076,2022-11-23 21:44:22,Novosibirsk,standard,4.26,fashion,active
+S00077,2022-11-29 11:16:43,Kazan,basic,4.62,kids,active
+S00078,2024-04-03 06:05:41,Moscow,basic,4.45,electronics,active
+S00079,2024-07-27 11:57:08,Novosibirsk,standard,4.56,beauty,active
+S00080,2024-03-16 18:18:11,Kazan,standard,4.71,sports,active
+S00081,2022-12-08 06:01:56,Kazan,premium,4.33,fashion,blocked
+S00082,2022-11-03 00:38:42,Yekaterinburg,standard,3.85,home,active
+S00083,2022-12-07 15:50:27,Saint Petersburg,basic,4.75,fashion,active
+S00084,2024-01-15 21:04:48,Saint Petersburg,basic,4.7,beauty,active
+S00085,2022-01-18 01:29:55,Moscow,standard,4.37,kids,active
+S00086,2024-12-18 09:39:39,Other,standard,4.21,kids,active
+S00087,2023-08-22 18:04:10,Kazan,basic,4.21,sports,active
+S00088,2024-03-01 02:15:52,Novosibirsk,basic,4.24,electronics,active
+S00089,2022-10-25 01:10:04,Saint Petersburg,basic,4.48,electronics,active
+S00090,2023-08-20 02:12:51,Saint Petersburg,standard,5.0,fashion,active
+S00091,2022-07-27 08:00:31,Moscow,standard,4.86,home,active
+S00092,2024-10-17 06:37:17,Novosibirsk,standard,3.71,home,active
+S00093,2023-10-08 12:17:13,Other,standard,4.59,home,paused
+S00094,2024-04-27 01:29:44,Other,basic,4.46,kids,active
+S00095,2022-06-26 14:22:18,Moscow,standard,4.75,home,active
+S00096,2022-10-23 19:07:10,Moscow,standard,4.45,sports,active
+S00097,2024-01-29 05:34:52,Moscow,premium,,beauty,active
+S00098,2023-08-02 17:03:43,Yekaterinburg,basic,4.31,electronics,active
+S00099,2024-10-15 18:37:58,Novosibirsk,standard,4.67,electronics,active
+S00100,2023-10-15 14:34:25,Saint Petersburg,standard,3.86,fashion,active
+S00101,2024-09-15 11:41:45,Yekaterinburg,basic,4.83,home,active
+S00102,2022-12-28 04:02:13,Saint Petersburg,standard,4.83,sports,active
+S00103,2022-04-22 07:46:47,Other,basic,4.35,beauty,active
+S00104,2024-10-10 17:38:30,Novosibirsk,standard,4.56,auto,blocked
+S00105,2023-11-13 21:01:11,Yekaterinburg,standard,4.25,auto,active
+S00106,2024-10-20 22:36:09,Kazan,basic,4.76,fashion,active
+S00107,2023-10-17 01:58:31,Other,basic,4.35,fashion,active
+S00108,2022-05-30 03:58:39,Kazan,basic,4.03,fashion,active
+S00109,2024-10-17 04:20:45,Other,basic,4.32,fashion,active
+S00110,2022-11-17 15:42:25,Novosibirsk,standard,4.25,kids,active
+S00111,2022-03-22 05:23:59,Saint Petersburg,standard,4.26,beauty,active
+S00112,2024-06-23 05:40:28,Saint Petersburg,standard,4.71,kids,active
+S00113,2024-11-20 23:34:48,Saint Petersburg,basic,4.54,home,active
+S00114,2024-02-06 07:54:21,Novosibirsk,basic,4.62,sports,active
+S00115,2024-06-08 15:33:17,Saint Petersburg,premium,3.9,electronics,active
+S00116,2022-09-28 10:22:48,Novosibirsk,standard,4.35,fashion,active
+S00117,2024-01-17 06:56:05,Yekaterinburg,basic,4.19,beauty,active
+S00118,2023-07-06 18:28:27,Other,standard,4.52,home,active
+S00119,2022-03-13 13:17:44,Other,basic,4.88,auto,active
+S00120,2022-05-26 08:50:17,Other,standard,4.25,kids,active
+S00121,2023-06-03 23:15:59,Novosibirsk,standard,5.0,beauty,active
+S00122,2024-07-17 07:11:21,Other,premium,4.4,beauty,active
+S00123,2022-12-18 18:15:51,Novosibirsk,premium,3.97,electronics,active
+S00124,2023-09-15 05:11:10,Other,basic,4.78,home,active
+S00125,2024-03-08 20:43:32,Other,basic,5.0,home,active
+S00126,2024-11-12 23:33:05,Moscow,premium,4.35,home,active
+S00127,2024-10-30 17:25:05,Saint Petersburg,basic,4.06,electronics,active
+S00128,2023-04-07 00:58:55,Other,basic,4.12,auto,active
+S00129,2023-11-01 14:38:26,Kazan,basic,4.7,fashion,active
+S00130,2024-04-28 04:34:43,Novosibirsk,basic,4.32,electronics,active
+S00131,2023-04-19 02:21:22,Yekaterinburg,basic,4.42,home,active
+S00132,2023-03-15 10:09:43,Kazan,standard,4.53,home,active
+S00133,2022-04-01 06:47:02,Saint Petersburg,basic,4.86,electronics,active
+S00134,2024-01-30 19:03:19,Kazan,basic,4.81,electronics,active
+S00135,2022-10-25 00:17:17,Saint Petersburg,premium,3.96,kids,active
+S00136,2022-03-25 17:54:59,Saint Petersburg,basic,4.18,auto,active
+S00137,2024-04-02 19:51:44,Novosibirsk,standard,4.45,sports,active
+S00138,2024-12-02 13:24:46,Saint Petersburg,standard,4.68,sports,active
+S00139,2024-04-16 14:17:22,Saint Petersburg,standard,4.4,beauty,active
+S00140,2023-02-16 12:49:47,Novosibirsk,standard,4.82,sports,active
+S00141,2023-05-07 22:23:24,Yekaterinburg,basic,4.65,sports,active
+S00142,2023-06-12 11:42:41,Moscow,basic,4.74,kids,active
+S00143,2022-03-08 21:49:23,Yekaterinburg,basic,4.64,beauty,active
+S00144,2024-02-09 20:35:50,Saint Petersburg,standard,4.1,beauty,active
+S00145,2023-10-17 05:04:39,Kazan,basic,4.02,home,paused
+S00146,2024-11-04 18:48:30,Other,basic,3.73,beauty,active
+S00147,2022-07-03 08:08:14,Novosibirsk,standard,4.55,sports,paused
+S00148,2023-08-07 19:49:57,Other,basic,4.51,kids,active
+S00149,2022-09-13 12:06:10,Moscow,basic,4.72,fashion,active
+S00150,2023-02-02 12:17:55,Other,standard,4.98,electronics,active
+S00151,2024-11-27 08:17:08,Kazan,basic,4.62,kids,active
+S00152,2022-10-16 00:13:24,Other,basic,4.37,kids,active
+S00153,2023-09-01 22:40:14,Moscow,standard,4.7,sports,active
+S00154,2022-02-09 10:37:21,Kazan,standard,3.63,home,active
+S00155,2024-12-11 20:50:17,Kazan,basic,4.42,auto,active
+S00156,2024-09-19 03:35:47,Yekaterinburg,standard,3.8,sports,active
+S00157,2022-03-24 05:09:33,Kazan,basic,4.28,electronics,active
+S00158,2022-04-05 15:01:57,Kazan,standard,4.49,auto,active
+S00159,2024-09-11 06:42:55,Yekaterinburg,basic,4.11,home,active
+S00160,2024-03-26 19:42:50,Other,basic,4.68,fashion,active
+S00161,2023-09-18 09:50:45,Saint Petersburg,basic,4.59,sports,active
+S00162,2022-03-08 15:58:41,Saint Petersburg,basic,4.47,beauty,active
+S00163,2024-01-03 15:16:58,Saint Petersburg,basic,4.54,home,active
+S00164,2023-05-05 10:06:37,Other,basic,4.06,fashion,active
+S00165,2024-07-17 09:36:47,Moscow,standard,4.49,kids,active
+S00166,2024-04-25 22:25:12,Saint Petersburg,basic,4.17,auto,active
+S00167,2024-07-12 03:44:40,Novosibirsk,basic,4.41,electronics,active
+S00168,2023-09-02 13:20:31,Moscow,basic,4.54,electronics,paused
+S00169,2022-08-23 01:21:34,Kazan,basic,4.09,auto,active
+S00170,2022-12-03 11:48:33,Moscow,standard,4.37,home,active
+S00171,2024-04-09 11:08:44,Novosibirsk,basic,3.97,home,active
+S00172,2022-06-28 14:58:10,Saint Petersburg,basic,4.04,beauty,active
+S00173,2024-01-25 04:20:14,Yekaterinburg,standard,3.91,sports,active
+S00174,2023-11-02 10:48:09,Moscow,basic,4.55,electronics,active
+S00175,2022-06-25 04:55:04,Novosibirsk,standard,4.21,home,paused
+S00176,2023-01-05 21:38:11,Moscow,basic,4.68,fashion,active
+S00177,2024-01-28 22:54:54,Saint Petersburg,basic,4.49,electronics,active
+S00178,2023-09-28 03:50:50,Novosibirsk,basic,4.68,electronics,active
+S00179,2023-09-27 15:28:52,Kazan,basic,4.32,home,active
+S00180,2024-11-04 23:06:15,Other,basic,4.77,fashion,active
+S00181,2024-08-02 13:13:48,Other,basic,3.77,sports,active
+S00182,2023-07-21 00:22:57,Yekaterinburg,premium,4.29,electronics,paused
+S00183,2022-03-29 06:27:26,Kazan,standard,4.98,electronics,active
+S00184,2023-07-27 08:47:59,Yekaterinburg,premium,4.55,fashion,active
+S00185,2022-11-08 19:19:06,Moscow,basic,4.88,home,active
+S00186,2023-05-19 23:42:45,Saint Petersburg,basic,5.0,auto,active
+S00187,2022-11-11 05:06:58,Moscow,standard,4.35,auto,active
+S00188,2024-05-20 11:14:26,Kazan,standard,4.46,auto,active
+S00189,2023-06-16 02:38:18,Saint Petersburg,basic,3.95,fashion,active
+S00190,2023-04-03 09:16:36,Moscow,basic,4.54,home,active
+S00191,2024-05-05 11:00:20,Kazan,basic,5.0,sports,active
+S00192,2022-04-03 18:44:39,Novosibirsk,standard,4.64,electronics,active
+S00193,2022-04-13 11:11:13,Yekaterinburg,standard,4.69,electronics,active
+S00194,2024-04-29 00:35:56,Moscow,premium,4.22,electronics,active
+S00195,2022-08-26 01:55:38,Saint Petersburg,standard,4.45,beauty,active
+S00196,2024-10-14 07:19:11,Yekaterinburg,basic,4.43,home,active
+S00197,2022-08-02 20:40:23,Yekaterinburg,standard,4.55,fashion,active
+S00198,2022-07-06 16:01:55,Moscow,basic,3.97,home,active
+S00199,2023-05-05 07:03:01,Moscow,basic,4.32,sports,active
+S00200,2023-01-15 00:54:36,Saint Petersburg,basic,4.44,home,active
+S00201,2023-09-08 23:23:03,Saint Petersburg,basic,4.24,auto,active
+S00202,2022-11-12 20:35:39,Novosibirsk,basic,3.99,home,active
+S00203,2024-12-08 05:34:22,Saint Petersburg,basic,3.94,electronics,active
+S00204,2022-03-22 12:51:53,Kazan,premium,4.04,auto,active
+S00205,2022-07-18 00:00:10,Saint Petersburg,standard,4.23,home,active
+S00206,2024-11-29 12:56:22,Novosibirsk,standard,4.13,beauty,active
+S00207,2024-01-06 12:08:46,Saint Petersburg,standard,4.39,electronics,active
+S00208,2023-11-25 02:26:09,Saint Petersburg,standard,4.88,home,active
+S00209,2023-09-22 10:20:05,Novosibirsk,basic,4.55,electronics,active
+S00210,2022-04-19 15:43:36,Yekaterinburg,premium,4.46,home,active
+S00211,2024-06-23 11:42:58,Saint Petersburg,basic,5.0,fashion,active
+S00212,2023-11-30 11:24:28,Novosibirsk,basic,4.65,sports,active
+S00213,2022-09-07 05:01:28,Yekaterinburg,standard,3.93,kids,active
+S00214,2022-09-05 06:26:24,Saint Petersburg,standard,4.23,sports,active
+S00215,2024-07-04 10:47:42,Yekaterinburg,basic,4.19,electronics,active
+S00216,2022-12-16 18:55:23,Yekaterinburg,basic,4.59,fashion,active
+S00217,2024-09-23 18:29:50,Other,basic,4.56,electronics,active
+S00218,2024-08-06 16:58:32,Saint Petersburg,basic,4.89,home,active
+S00219,2024-09-27 08:46:33,Yekaterinburg,basic,4.15,fashion,active
+S00220,2022-12-18 09:20:29,Novosibirsk,basic,3.72,fashion,active
+S00221,2024-03-14 18:11:14,Kazan,basic,4.63,auto,active
+S00222,2023-08-03 12:49:19,Yekaterinburg,premium,4.22,electronics,active
+S00223,2023-07-21 09:54:05,Kazan,basic,4.83,home,active
+S00224,2023-10-10 19:33:03,Kazan,standard,4.46,beauty,active
+S00225,2024-02-04 00:51:36,Novosibirsk,basic,4.98,home,active
+S00226,2023-06-14 13:39:59,Saint Petersburg,basic,4.25,auto,active
+S00227,2023-05-20 22:32:04,Saint Petersburg,standard,4.44,kids,active
+S00228,2022-09-03 22:56:01,Moscow,basic,4.52,sports,active
+S00229,2024-07-29 23:30:32,Kazan,basic,4.7,fashion,active
+S00230,2024-07-25 17:01:40,Moscow,basic,4.68,auto,active
+S00231,2023-12-13 13:30:37,Kazan,basic,3.95,fashion,active
+S00232,2024-05-05 12:43:27,Kazan,basic,4.45,sports,active
+S00233,2022-04-17 07:02:56,Novosibirsk,standard,4.56,kids,active
+S00234,2024-05-30 07:44:56,Novosibirsk,basic,4.8,sports,active
+S00235,2022-04-27 11:38:52,Yekaterinburg,basic,4.41,fashion,active
+S00236,2022-09-02 22:11:15,Kazan,basic,4.93,auto,active
+S00237,2023-08-18 08:20:30,Other,premium,4.52,home,active
+S00238,2024-01-17 23:01:19,Other,basic,4.8,fashion,active
+S00239,2023-04-29 15:08:15,Kazan,standard,3.83,electronics,active
+S00240,2022-05-17 14:44:01,Saint Petersburg,basic,4.74,beauty,active
+S00241,2022-07-12 07:52:36,Moscow,basic,4.62,beauty,active
+S00242,2023-03-03 18:12:58,Saint Petersburg,standard,4.37,home,active
+S00243,2023-01-31 11:12:18,Novosibirsk,basic,4.43,fashion,active
+S00244,2023-08-08 09:17:31,Saint Petersburg,basic,4.56,electronics,active
+S00245,2022-02-02 09:02:47,Saint Petersburg,premium,4.26,home,active
+S00246,2022-07-09 12:14:57,Other,standard,3.61,home,active
+S00247,2023-12-07 12:31:41,Kazan,basic,4.83,home,active
+S00248,2022-05-01 13:37:28,Yekaterinburg,basic,4.46,beauty,active
+S00249,2024-11-18 22:39:17,Yekaterinburg,basic,4.64,fashion,active
+S00250,2023-09-26 00:17:25,Novosibirsk,basic,4.95,home,active
+S00251,2022-06-26 06:36:56,Yekaterinburg,basic,4.79,beauty,active
+S00252,2022-12-11 20:34:44,Moscow,basic,3.78,auto,paused
+S00253,2022-10-09 13:02:56,Moscow,basic,3.95,fashion,active
+S00254,2023-06-08 21:10:04,Moscow,standard,4.22,sports,active
+S00255,2022-09-01 13:26:20,Saint Petersburg,basic,3.61,fashion,active
+S00256,2022-01-06 10:09:03,Saint Petersburg,standard,4.36,home,active
+S00257,2024-03-07 23:51:15,Moscow,basic,4.93,home,active
+S00258,2023-03-05 12:09:56,Moscow,premium,4.26,home,active
+S00259,2024-08-15 18:09:03,Moscow,basic,,sports,paused
+S00260,2022-08-12 02:20:58,Yekaterinburg,basic,4.01,fashion,active
+S00261,2023-07-30 10:38:35,Kazan,basic,4.94,home,active
+S00262,2024-04-05 17:38:14,Saint Petersburg,basic,4.29,electronics,active
+S00263,2023-07-21 15:27:05,Moscow,premium,4.46,fashion,active
+S00264,2023-12-25 11:58:23,Yekaterinburg,standard,4.79,beauty,active
+S00265,2024-07-21 08:49:43,Other,standard,5.0,home,active
+S00266,2023-01-27 02:27:00,Yekaterinburg,premium,4.23,sports,active
+S00267,2022-09-30 06:34:10,Kazan,basic,4.43,sports,active
+S00268,2022-06-21 23:27:11,Saint Petersburg,premium,4.14,auto,active
+S00269,2023-07-12 05:14:58,Saint Petersburg,standard,4.19,home,active
+S00270,2022-01-30 11:34:02,Kazan,basic,4.71,home,active
+S00271,2022-01-08 07:43:49,Saint Petersburg,basic,4.25,electronics,active
+S00272,2023-12-04 00:03:13,Moscow,basic,3.92,beauty,active
+S00273,2023-04-29 13:49:56,Kazan,standard,3.99,auto,active
+S00274,2024-10-03 16:45:02,Other,basic,4.81,auto,active
+S00275,2022-07-25 01:32:11,Novosibirsk,standard,5.0,fashion,active
+S00276,2024-06-19 12:22:09,Moscow,premium,3.7,fashion,active
+S00277,2024-04-13 16:14:42,Yekaterinburg,premium,4.37,kids,active
+S00278,2022-11-25 09:37:43,Novosibirsk,basic,4.52,auto,active
+S00279,2022-03-30 09:03:09,Moscow,basic,3.75,fashion,paused
+S00280,2023-08-16 20:13:13,Yekaterinburg,basic,4.94,home,paused
+S00281,2023-01-31 05:28:27,Yekaterinburg,basic,5.0,sports,active
+S00282,2022-06-25 22:03:28,Kazan,basic,3.82,sports,active
+S00283,2023-05-16 07:44:58,Kazan,basic,4.5,kids,paused
+S00284,2022-02-21 18:11:22,Other,basic,4.82,sports,active
+S00285,2023-07-16 18:59:36,Saint Petersburg,standard,5.0,auto,active
+S00286,2023-06-23 00:12:20,Kazan,basic,4.94,auto,active
+S00287,2022-01-09 20:12:50,Moscow,basic,4.57,electronics,active
+S00288,2024-01-10 11:13:40,Other,standard,4.38,electronics,active
+S00289,2022-07-10 11:59:14,Yekaterinburg,basic,4.58,electronics,active
+S00290,2022-07-20 22:26:32,Saint Petersburg,standard,4.42,kids,active
+S00291,2022-10-05 07:07:58,Saint Petersburg,basic,4.54,home,active
+S00292,2024-11-11 07:56:21,Other,standard,4.34,home,active
+S00293,2022-08-11 05:17:07,Kazan,basic,4.84,sports,active
+S00294,2024-04-05 07:20:21,Other,basic,4.91,home,active
+S00295,2023-12-03 00:22:20,Novosibirsk,basic,4.44,beauty,blocked
+S00296,2024-09-17 15:53:57,Moscow,standard,4.18,electronics,active
+S00297,2024-05-24 15:04:02,Moscow,basic,4.45,beauty,active
+S00298,2022-12-03 10:03:58,Kazan,standard,4.61,kids,active
+S00299,2023-04-13 04:41:14,Novosibirsk,standard,4.48,fashion,active
+S00300,2022-05-22 00:47:32,Moscow,premium,5.0,fashion,active
+S00301,2023-06-21 03:43:50,Other,premium,4.3,kids,active
+S00302,2022-04-06 14:11:33,Yekaterinburg,basic,4.57,sports,active
+S00303,2023-01-25 19:11:33,Kazan,basic,5.0,kids,active
+S00304,2023-08-16 03:59:38,Kazan,standard,4.41,auto,active
+S00305,2022-12-12 13:15:51,Moscow,standard,4.27,sports,active
+S00306,2022-07-11 20:28:00,Moscow,basic,4.58,electronics,active
+S00307,2023-10-28 01:01:39,Other,basic,4.55,fashion,active
+S00308,2023-02-07 06:54:21,Other,basic,4.8,home,active
+S00309,2024-09-10 00:45:20,Moscow,standard,4.27,home,active
+S00310,2022-04-16 18:47:27,Yekaterinburg,basic,4.6,home,active
+S00311,2023-04-07 00:07:29,Saint Petersburg,basic,4.84,home,active
+S00312,2022-04-21 00:57:54,Kazan,basic,4.39,electronics,active
+S00313,2022-08-15 04:19:34,Kazan,standard,4.16,electronics,active
+S00314,2023-05-23 15:31:53,Yekaterinburg,premium,4.73,home,active
+S00315,2022-04-01 10:16:53,Novosibirsk,basic,4.78,kids,active
+S00316,2022-12-30 14:42:37,Yekaterinburg,basic,4.56,electronics,paused
+S00317,2023-02-24 11:58:58,Novosibirsk,basic,3.59,electronics,paused
+S00318,2022-05-12 09:07:12,Saint Petersburg,standard,4.76,beauty,active
+S00319,2023-10-04 11:32:52,Kazan,premium,4.47,electronics,active
+S00320,2024-07-27 14:12:38,Yekaterinburg,basic,5.0,fashion,active
+S00321,2023-10-28 12:10:58,Saint Petersburg,basic,4.54,electronics,active
+S00322,2022-07-25 01:53:56,Other,basic,4.07,electronics,active
+S00323,2024-03-18 19:38:44,Moscow,basic,,beauty,active
+S00324,2023-10-06 18:02:40,Saint Petersburg,basic,4.38,fashion,paused
+S00325,2023-10-01 04:17:04,Yekaterinburg,basic,5.0,home,active
+S00326,2022-06-12 21:09:27,Other,standard,4.22,sports,active
+S00327,2022-01-23 01:44:19,Moscow,standard,4.09,electronics,active
+S00328,2024-04-27 00:43:57,Moscow,standard,4.24,sports,paused
+S00329,2022-03-23 17:49:34,Yekaterinburg,standard,4.5,fashion,active
+S00330,2022-03-20 12:14:35,Novosibirsk,basic,4.79,sports,active
+S00331,2022-03-12 00:01:07,Novosibirsk,standard,4.05,beauty,active
+S00332,2022-07-09 12:26:38,Kazan,standard,3.82,electronics,active
+S00333,2024-10-19 09:49:27,Other,basic,4.43,home,active
+S00334,2022-06-09 04:22:53,Yekaterinburg,basic,4.24,kids,active
+S00335,2022-03-10 09:24:39,Other,basic,4.67,fashion,active
+S00336,2024-11-29 20:16:07,Novosibirsk,premium,4.05,electronics,paused
+S00337,2023-02-15 17:16:19,Novosibirsk,standard,4.26,kids,active
+S00338,2022-11-18 14:57:04,Saint Petersburg,basic,4.77,auto,active
+S00339,2024-01-11 01:52:22,Moscow,standard,4.61,kids,active
+S00340,2022-08-11 07:27:04,Yekaterinburg,standard,3.9,auto,active
+S00341,2022-03-07 17:14:30,Yekaterinburg,basic,4.4,auto,active
+S00342,2023-07-18 12:26:34,Novosibirsk,standard,3.92,kids,active
+S00343,2024-07-04 08:18:48,Moscow,standard,4.91,electronics,active
+S00344,2023-09-18 20:34:25,Moscow,basic,4.9,beauty,active
+S00345,2024-01-07 09:39:07,Saint Petersburg,standard,4.13,sports,active
+S00346,2022-05-24 14:01:06,Saint Petersburg,standard,3.86,kids,active
+S00347,2024-12-02 14:08:57,Novosibirsk,basic,4.84,fashion,active
+S00348,2022-04-25 22:40:30,Kazan,premium,4.32,electronics,active
+S00349,2023-12-26 16:55:31,Other,standard,4.89,kids,paused
+S00350,2023-11-15 02:54:05,Saint Petersburg,basic,4.34,fashion,active
+S00351,2022-06-24 14:02:38,Yekaterinburg,basic,4.44,electronics,active
+S00352,2022-08-30 14:09:33,Saint Petersburg,standard,4.38,fashion,active
+S00353,2022-11-21 12:25:47,Saint Petersburg,standard,4.44,electronics,active
+S00354,2023-09-30 23:22:29,Other,basic,4.26,auto,active
+S00355,2023-08-18 18:32:33,Saint Petersburg,premium,3.71,beauty,active
+S00356,2023-02-03 02:25:43,Kazan,basic,4.47,home,active
+S00357,2023-11-11 06:26:58,Moscow,standard,4.35,electronics,active
+S00358,2023-11-16 21:55:16,Yekaterinburg,standard,3.84,fashion,active
+S00359,2024-02-24 07:16:10,Saint Petersburg,basic,4.35,home,active
+S00360,2024-12-04 23:11:11,Yekaterinburg,premium,4.25,home,active
+S00361,2024-06-26 12:28:02,Saint Petersburg,premium,3.91,home,active
+S00362,2022-03-04 22:29:39,Other,basic,4.37,fashion,active
+S00363,2022-02-13 14:55:07,Novosibirsk,basic,4.26,electronics,active
+S00364,2024-07-31 00:12:34,Novosibirsk,premium,3.88,fashion,active
+S00365,2022-08-30 21:37:17,Kazan,standard,4.7,beauty,active
+S00366,2022-02-27 12:28:53,Other,standard,4.67,kids,active
+S00367,2022-09-27 19:21:36,Yekaterinburg,premium,4.64,sports,active
+S00368,2024-07-13 21:31:53,Novosibirsk,basic,4.83,fashion,active
+S00369,2024-08-06 10:55:24,Yekaterinburg,basic,4.54,beauty,active
+S00370,2024-04-22 13:12:55,Other,basic,5.0,fashion,active
+S00371,2022-08-19 11:27:43,Other,standard,3.71,home,active
+S00372,2024-02-22 09:02:31,Moscow,basic,4.31,electronics,active
+S00373,2024-02-09 05:59:52,Novosibirsk,basic,4.56,electronics,active
+S00374,2023-10-04 08:59:56,Novosibirsk,standard,4.47,fashion,active
+S00375,2022-01-01 23:58:47,Other,basic,4.32,electronics,active
+S00376,2024-06-21 06:47:03,Yekaterinburg,basic,4.5,electronics,active
+S00377,2024-10-24 01:31:53,Other,premium,4.45,home,active
+S00378,2022-05-23 04:00:36,Moscow,standard,3.83,electronics,active
+S00379,2024-11-09 02:55:26,Kazan,standard,4.25,kids,active
+S00380,2022-06-04 19:34:44,Moscow,standard,4.17,home,active
+S00381,2024-04-20 07:17:53,Saint Petersburg,standard,4.44,fashion,active
+S00382,2022-12-26 18:03:58,Saint Petersburg,basic,4.73,sports,active
+S00383,2023-02-27 04:16:47,Kazan,standard,4.41,auto,active
+S00384,2023-05-10 05:07:02,Moscow,standard,4.68,kids,active
+S00385,2024-03-19 05:27:52,Other,standard,4.11,auto,active
+S00386,2023-03-08 03:03:36,Saint Petersburg,basic,4.67,electronics,active
+S00387,2022-09-12 20:19:06,Novosibirsk,basic,4.2,home,active
+S00388,2022-01-04 15:41:36,Saint Petersburg,standard,4.75,fashion,active
+S00389,2024-06-21 20:46:25,Moscow,basic,4.19,fashion,active
+S00390,2023-01-14 06:20:42,Yekaterinburg,basic,3.69,fashion,active
+S00391,2023-12-20 06:08:26,Novosibirsk,standard,4.35,sports,active
+S00392,2024-05-05 15:20:58,Saint Petersburg,standard,4.59,kids,active
+S00393,2022-08-15 18:01:19,Moscow,basic,4.43,fashion,active
+S00394,2024-06-29 23:05:57,Kazan,basic,4.64,sports,active
+S00395,2023-09-09 22:28:25,Kazan,standard,4.42,electronics,active
+S00396,2022-05-08 04:32:27,Yekaterinburg,basic,4.32,fashion,active
+S00397,2024-04-13 01:15:24,Moscow,basic,4.75,auto,active
+S00398,2022-04-25 11:04:12,Kazan,basic,4.78,beauty,active
+S00399,2022-05-20 17:36:13,Yekaterinburg,basic,4.62,beauty,active
+S00400,2022-12-15 20:47:55,Saint Petersburg,basic,4.94,home,active
+S00401,2024-06-07 02:34:15,Kazan,standard,4.03,electronics,active
+S00402,2022-05-31 11:16:14,Novosibirsk,standard,3.87,fashion,active
+S00403,2024-10-06 00:02:32,Moscow,basic,4.32,fashion,active
+S00404,2023-12-09 16:38:30,Yekaterinburg,basic,4.21,auto,active
+S00405,2022-07-02 06:47:10,Moscow,basic,4.61,fashion,active
+S00406,2023-03-28 22:14:21,Novosibirsk,basic,4.79,home,active
+S00407,2024-10-03 08:25:30,Novosibirsk,standard,5.0,sports,active
+S00408,2023-05-31 18:27:13,Saint Petersburg,standard,4.84,auto,active
+S00409,2023-07-20 17:06:26,Other,basic,4.24,kids,active
+S00410,2022-09-11 18:21:31,Kazan,premium,4.51,kids,active
+S00411,2024-10-13 07:01:37,Other,standard,4.55,fashion,active
+S00412,2023-05-09 20:48:50,Kazan,basic,4.37,beauty,active
+S00413,2024-06-09 19:57:23,Kazan,basic,3.93,fashion,active
+S00414,2023-01-06 10:41:36,Moscow,basic,5.0,beauty,active
+S00415,2022-12-23 23:18:44,Kazan,standard,4.14,electronics,active
+S00416,2023-05-11 11:27:27,Moscow,basic,5.0,sports,active
+S00417,2024-12-05 20:10:30,Yekaterinburg,basic,4.34,auto,active
+S00418,2024-07-04 01:55:00,Moscow,standard,4.81,sports,paused
+S00419,2023-03-26 20:26:07,Novosibirsk,basic,3.82,electronics,active
+S00420,2023-02-04 23:59:50,Novosibirsk,basic,4.4,auto,active
+S00421,2022-12-25 11:15:48,Novosibirsk,standard,4.48,beauty,active
+S00422,2022-06-10 03:46:38,Saint Petersburg,standard,4.31,auto,active
+S00423,2023-11-01 16:29:12,Kazan,basic,4.92,kids,active
+S00424,2024-08-03 17:17:26,Kazan,basic,4.59,home,active
+S00425,2023-05-06 14:37:59,Kazan,basic,4.61,kids,active
+S00426,2024-07-12 17:55:01,Kazan,basic,4.55,home,active
+S00427,2022-05-26 02:02:43,Kazan,standard,4.62,fashion,active
+S00428,2024-02-29 02:22:46,Yekaterinburg,basic,4.43,home,active
+S00429,2024-09-09 09:58:48,Novosibirsk,basic,4.35,fashion,active
+S00430,2022-06-12 22:08:52,Novosibirsk,basic,4.21,electronics,active
+S00431,2023-03-07 13:14:02,Saint Petersburg,basic,4.16,kids,active
+S00432,2023-08-04 09:36:34,Novosibirsk,standard,4.11,home,active
+S00433,2022-01-12 09:28:11,Other,standard,4.5,home,active
+S00434,2023-03-01 15:56:49,Saint Petersburg,standard,4.38,beauty,active
+S00435,2022-01-07 08:49:06,Moscow,standard,4.36,electronics,active
+S00436,2023-08-21 08:38:44,Other,basic,4.2,electronics,active
+S00437,2023-05-08 03:17:50,Yekaterinburg,premium,4.33,fashion,active
+S00438,2022-07-03 19:48:47,Moscow,premium,4.5,home,active
+S00439,2022-11-07 06:35:17,Saint Petersburg,premium,4.29,home,active
+S00440,2023-10-27 20:42:35,Moscow,standard,4.59,electronics,active
+S00441,2022-11-13 19:22:50,Moscow,basic,4.41,home,paused
+S00442,2024-10-26 00:54:21,Saint Petersburg,basic,4.34,beauty,active
+S00443,2022-12-21 10:30:23,Novosibirsk,standard,3.85,fashion,active
+S00444,2023-06-16 10:05:11,Kazan,basic,4.68,beauty,active
+S00445,2024-11-16 00:16:02,Moscow,premium,4.5,fashion,active
+S00446,2023-03-05 11:02:24,Novosibirsk,basic,4.72,fashion,active
+S00447,2022-02-01 02:10:55,Kazan,basic,4.1,electronics,active
+S00448,2023-07-22 07:59:42,Kazan,basic,4.56,beauty,active
+S00449,2024-06-29 13:48:41,Novosibirsk,basic,4.35,sports,paused
+S00450,2024-08-08 16:33:40,Other,basic,5.0,beauty,active
+S00451,2022-10-10 07:12:11,Novosibirsk,basic,4.23,kids,active
+S00452,2024-06-21 23:37:58,Yekaterinburg,basic,4.47,auto,active
+S00453,2023-04-04 19:18:04,Novosibirsk,basic,3.86,beauty,active
+S00454,2022-11-17 17:38:40,Other,standard,4.16,sports,active
+S00455,2022-08-26 02:32:52,Kazan,standard,4.84,fashion,active
+S00456,2024-08-22 22:32:06,Novosibirsk,basic,4.43,sports,active
+S00457,2024-08-22 04:48:02,Yekaterinburg,basic,4.3,electronics,active
+S00458,2023-03-16 05:32:07,Yekaterinburg,standard,4.65,fashion,active
+S00459,2023-11-19 15:48:25,Other,basic,4.36,kids,active
+S00460,2023-07-22 18:02:52,Kazan,standard,4.61,home,active
+S00461,2022-03-09 13:10:55,Yekaterinburg,basic,4.41,beauty,active
+S00462,2024-01-21 15:20:30,Moscow,basic,4.08,electronics,active
+S00463,2022-05-14 01:01:17,Moscow,basic,4.24,fashion,active
+S00464,2023-01-22 19:13:26,Saint Petersburg,basic,,auto,active
+S00465,2023-09-11 13:05:35,Kazan,basic,4.75,home,active
+S00466,2023-12-14 16:21:42,Other,basic,4.25,home,active
+S00467,2022-08-20 21:13:02,Saint Petersburg,basic,4.29,electronics,active
+S00468,2024-11-08 04:43:37,Other,standard,4.11,home,active
+S00469,2023-12-16 22:02:05,Other,premium,4.48,electronics,active
+S00470,2024-11-27 22:24:46,Yekaterinburg,basic,4.56,sports,active
+S00471,2022-12-21 06:23:44,Yekaterinburg,basic,4.51,fashion,active
+S00472,2024-07-31 05:36:43,Kazan,basic,4.02,home,active
+S00473,2023-05-11 07:12:26,Other,basic,4.47,beauty,active
+S00474,2022-01-15 21:44:09,Other,basic,4.19,fashion,active
+S00475,2023-08-05 06:31:07,Saint Petersburg,basic,4.58,home,active
+S00476,2024-03-28 22:26:55,Novosibirsk,basic,4.88,kids,active
+S00477,2022-02-15 06:20:21,Saint Petersburg,basic,4.75,fashion,active
+S00478,2023-03-02 17:43:00,Saint Petersburg,standard,4.37,kids,active
+S00479,2024-06-23 04:16:46,Kazan,standard,4.77,beauty,active
+S00480,2022-09-14 00:18:04,Yekaterinburg,basic,4.3,fashion,active
+S00481,2023-04-20 03:21:49,Yekaterinburg,basic,4.86,electronics,active
+S00482,2023-09-18 02:25:29,Saint Petersburg,basic,3.75,electronics,active
+S00483,2023-04-30 12:16:46,Other,premium,4.5,auto,active
+S00484,2023-10-19 09:29:03,Moscow,basic,4.05,fashion,active
+S00485,2024-04-04 13:47:43,Other,premium,4.15,sports,active
+S00486,2023-04-29 15:39:34,Saint Petersburg,standard,4.34,auto,active
+S00487,2023-07-31 05:27:56,Moscow,premium,4.52,home,active
+S00488,2023-04-23 07:34:03,Kazan,standard,4.64,beauty,paused
+S00489,2023-03-29 22:44:19,Yekaterinburg,basic,4.75,kids,active
+S00490,2022-01-11 06:53:18,Other,basic,4.01,kids,active
+S00491,2022-01-13 23:30:06,Yekaterinburg,standard,4.21,auto,active
+S00492,2022-10-04 09:18:52,Novosibirsk,basic,4.18,kids,paused
+S00493,2022-02-20 00:28:13,Other,standard,4.54,kids,active
+S00494,2024-03-01 19:37:00,Saint Petersburg,basic,4.01,fashion,active
+S00495,2024-11-01 20:48:53,Yekaterinburg,basic,4.1,beauty,active
+S00496,2022-01-31 14:55:11,Novosibirsk,basic,5.0,beauty,active
+S00497,2024-02-24 06:26:36,Saint Petersburg,basic,4.55,electronics,active
+S00498,2022-09-25 14:13:24,Saint Petersburg,basic,4.39,fashion,active
+S00499,2022-05-25 00:25:15,Yekaterinburg,basic,5.0,auto,active
+S00500,2023-12-25 03:09:39,Saint Petersburg,basic,5.0,electronics,active
+S00501,2024-09-02 20:37:37,Moscow,basic,4.44,auto,active
+S00502,2022-05-27 07:10:56,Kazan,basic,4.35,home,active
+S00503,2023-09-24 02:58:37,Kazan,basic,3.6,sports,active
+S00504,2024-05-07 20:17:54,Kazan,basic,4.72,home,active
+S00505,2022-02-28 23:33:17,Novosibirsk,standard,4.2,auto,active
+S00506,2023-03-23 16:40:16,Kazan,basic,4.56,electronics,paused
+S00507,2024-06-07 17:07:10,Yekaterinburg,premium,4.52,fashion,active
+S00508,2022-04-08 16:21:50,Moscow,basic,4.57,beauty,active
+S00509,2023-05-28 07:48:35,Saint Petersburg,basic,4.23,fashion,active
+S00510,2022-09-22 20:07:36,Yekaterinburg,basic,3.74,auto,active
+S00511,2024-10-22 01:23:32,Moscow,basic,4.31,electronics,active
+S00512,2022-02-16 15:24:43,Kazan,premium,3.82,auto,active
+S00513,2023-12-15 00:57:36,Moscow,basic,4.26,beauty,active
+S00514,2024-09-29 11:35:04,Other,basic,4.68,auto,active
+S00515,2024-12-19 12:00:12,Novosibirsk,basic,4.25,electronics,active
+S00516,2024-10-15 02:12:11,Other,standard,5.0,sports,active
+S00517,2022-08-21 07:11:37,Other,basic,3.76,beauty,active
+S00518,2022-04-24 16:48:42,Novosibirsk,premium,4.01,sports,active
+S00519,2024-01-04 21:57:08,Saint Petersburg,basic,4.64,kids,active
+S00520,2022-12-14 09:01:48,Yekaterinburg,standard,4.05,beauty,active
+S00521,2024-09-30 10:48:34,Saint Petersburg,basic,4.22,home,active
+S00522,2022-06-18 00:01:06,Kazan,standard,4.4,auto,paused
+S00523,2022-09-29 04:45:37,Other,basic,3.66,electronics,active
+S00524,2024-03-03 00:31:44,Kazan,basic,4.37,fashion,active
+S00525,2022-05-30 20:48:45,Other,basic,4.57,electronics,active
+S00526,2024-06-03 12:10:00,Other,basic,4.88,electronics,active
+S00527,2023-01-03 03:19:32,Novosibirsk,basic,4.29,beauty,paused
+S00528,2022-08-18 03:01:29,Saint Petersburg,basic,4.45,home,active
+S00529,2024-05-26 16:22:28,Kazan,standard,4.53,beauty,active
+S00530,2024-11-19 16:37:27,Yekaterinburg,standard,4.03,kids,active
+S00531,2023-06-20 10:11:54,Saint Petersburg,basic,3.76,auto,active
+S00532,2024-04-17 21:58:16,Novosibirsk,premium,3.72,home,active
+S00533,2024-01-02 04:23:13,Saint Petersburg,basic,4.62,beauty,active
+S00534,2022-11-08 13:23:50,Saint Petersburg,basic,4.67,sports,active
+S00535,2024-04-22 15:04:25,Saint Petersburg,standard,4.44,fashion,paused
+S00536,2023-07-07 06:56:05,Novosibirsk,basic,4.63,fashion,paused
+S00537,2024-01-16 10:11:45,Moscow,premium,4.55,sports,active
+S00538,2024-12-19 08:35:34,Yekaterinburg,premium,3.6,home,blocked
+S00539,2022-05-10 07:30:54,Novosibirsk,standard,4.48,electronics,active
+S00540,2024-01-27 01:49:47,Kazan,standard,4.53,electronics,active
+S00541,2023-08-17 11:12:59,Yekaterinburg,premium,4.67,beauty,active
+S00542,2022-03-09 21:41:09,Moscow,basic,5.0,auto,active
+S00543,2024-11-12 03:28:28,Moscow,premium,4.59,home,active
+S00544,2024-05-05 00:02:12,Other,basic,4.41,fashion,active
+S00545,2024-09-28 12:41:02,Novosibirsk,basic,4.46,electronics,active
+S00546,2024-06-08 21:51:21,Novosibirsk,basic,4.72,home,active
+S00547,2023-11-02 19:50:19,Saint Petersburg,basic,4.35,fashion,active
+S00548,2022-08-22 19:28:32,Saint Petersburg,standard,3.97,home,active
+S00549,2024-08-26 08:47:08,Novosibirsk,basic,3.96,kids,paused
+S00550,2024-02-26 04:15:47,Yekaterinburg,standard,4.64,kids,active
+S00551,2022-08-06 20:52:58,Kazan,premium,3.84,fashion,active
+S00552,2022-08-09 15:35:26,Saint Petersburg,basic,3.66,auto,active
+S00553,2022-01-28 11:06:30,Other,basic,4.45,sports,active
+S00554,2022-08-30 08:36:20,Other,premium,4.59,electronics,active
+S00555,2024-02-16 21:17:51,Yekaterinburg,basic,4.57,electronics,active
+S00556,2022-01-29 11:12:13,Kazan,standard,4.99,electronics,active
+S00557,2022-02-01 02:51:03,Novosibirsk,standard,4.28,home,active
+S00558,2023-10-10 02:07:10,Novosibirsk,standard,5.0,beauty,active
+S00559,2023-12-15 04:37:49,Other,basic,4.14,fashion,active
+S00560,2023-09-18 22:39:25,Novosibirsk,basic,3.98,sports,active
+S00561,2024-03-22 19:19:04,Other,basic,4.77,fashion,active
+S00562,2022-07-31 16:11:05,Saint Petersburg,basic,4.3,fashion,active
+S00563,2023-08-25 21:44:31,Saint Petersburg,premium,4.78,electronics,active
+S00564,2023-01-08 15:26:22,Novosibirsk,premium,4.84,fashion,active
+S00565,2024-10-27 22:16:15,Moscow,basic,3.69,fashion,active
+S00566,2024-09-13 12:19:41,Other,standard,4.8,home,paused
+S00567,2024-03-03 20:46:40,Novosibirsk,basic,4.09,beauty,active
+S00568,2023-10-20 19:25:51,Moscow,basic,4.8,fashion,active
+S00569,2022-01-18 00:37:59,Kazan,basic,4.52,electronics,active
+S00570,2023-10-03 07:51:06,Saint Petersburg,basic,4.52,sports,active
+S00571,2022-09-04 22:34:06,Yekaterinburg,basic,4.72,fashion,active
+S00572,2024-01-31 19:35:00,Novosibirsk,standard,4.34,electronics,blocked
+S00573,2023-06-05 19:31:06,Moscow,standard,4.67,home,active
+S00574,2023-03-04 15:17:25,Other,standard,4.06,electronics,active
+S00575,2024-11-14 13:58:33,Moscow,basic,4.51,fashion,active
+S00576,2023-02-10 10:17:18,Moscow,basic,4.47,fashion,active
+S00577,2023-05-25 09:26:55,Kazan,basic,4.36,beauty,active
+S00578,2023-07-12 05:47:58,Yekaterinburg,standard,,electronics,active
+S00579,2022-09-06 21:29:55,Saint Petersburg,premium,4.34,home,paused
+S00580,2023-07-13 07:07:55,Novosibirsk,basic,4.55,sports,active
+S00581,2022-01-18 00:33:25,Novosibirsk,basic,4.75,electronics,active
+S00582,2024-10-13 09:10:22,Saint Petersburg,basic,4.2,fashion,active
+S00583,2024-11-24 02:07:10,Novosibirsk,standard,4.59,auto,active
+S00584,2023-10-14 14:51:15,Other,basic,4.32,beauty,active
+S00585,2022-11-13 19:20:00,Novosibirsk,standard,4.44,beauty,active
+S00586,2023-04-27 22:14:51,Yekaterinburg,premium,4.68,electronics,active
+S00587,2023-12-09 14:59:00,Moscow,basic,4.7,electronics,active
+S00588,2023-11-19 19:11:25,Novosibirsk,basic,4.43,electronics,active
+S00589,2024-01-12 09:22:07,Kazan,basic,4.88,electronics,active
+S00590,2024-02-16 07:14:33,Novosibirsk,premium,4.38,fashion,active
+S00591,2024-06-05 10:28:27,Novosibirsk,standard,4.34,fashion,active
+S00592,2024-06-23 14:38:19,Yekaterinburg,standard,4.63,fashion,active
+S00593,2024-09-07 06:01:44,Saint Petersburg,premium,4.26,auto,active
+S00594,2023-03-22 19:23:22,Kazan,basic,4.23,auto,active
+S00595,2024-09-17 21:47:22,Moscow,basic,4.55,beauty,active
+S00596,2023-05-29 05:31:49,Saint Petersburg,basic,4.7,fashion,active
+S00597,2024-08-09 22:10:32,Novosibirsk,standard,4.55,fashion,blocked
+S00598,2023-03-18 23:35:07,Novosibirsk,basic,4.23,fashion,active
+S00599,2024-02-22 08:06:43,Kazan,premium,4.12,auto,paused
+S00600,2022-09-26 04:29:09,Novosibirsk,standard,4.27,fashion,active
+S00601,2023-07-12 09:40:21,Moscow,basic,4.48,electronics,active
+S00602,2023-09-03 11:08:50,Saint Petersburg,basic,4.33,auto,active
+S00603,2023-01-19 06:48:45,Saint Petersburg,basic,,home,active
+S00604,2024-06-27 01:39:15,Moscow,standard,4.78,beauty,active
+S00605,2024-08-24 02:59:22,Saint Petersburg,standard,5.0,fashion,active
+S00606,2024-03-23 15:05:41,Moscow,basic,4.1,fashion,active
+S00607,2022-01-04 02:24:53,Other,standard,4.28,auto,paused
+S00608,2022-08-08 13:02:37,Saint Petersburg,premium,4.42,electronics,active
+S00609,2023-05-13 16:30:20,Saint Petersburg,standard,4.14,home,active
+S00610,2023-10-06 09:54:43,Saint Petersburg,standard,4.71,kids,active
+S00611,2023-11-02 09:02:22,Novosibirsk,standard,4.7,sports,active
+S00612,2023-07-02 14:19:47,Yekaterinburg,standard,4.15,fashion,active
+S00613,2022-01-20 02:41:47,Other,standard,4.21,home,active
+S00614,2022-08-16 07:04:39,Yekaterinburg,premium,5.0,electronics,active
+S00615,2024-08-09 21:20:36,Novosibirsk,basic,4.22,electronics,active
+S00616,2022-03-06 04:08:15,Saint Petersburg,basic,4.09,home,active
+S00617,2022-04-29 13:30:45,Yekaterinburg,basic,4.0,home,active
+S00618,2022-08-03 00:04:11,Other,basic,5.0,electronics,active
+S00619,2024-01-27 04:08:56,Moscow,standard,3.74,sports,active
+S00620,2023-08-01 12:01:08,Yekaterinburg,basic,5.0,home,active
+S00621,2024-07-06 00:19:26,Yekaterinburg,basic,4.5,sports,active
+S00622,2023-11-01 04:07:38,Kazan,basic,4.14,kids,paused
+S00623,2023-02-02 22:42:16,Yekaterinburg,basic,4.56,electronics,active
+S00624,2023-12-15 13:32:17,Moscow,basic,4.49,fashion,active
+S00625,2022-11-23 09:18:59,Kazan,standard,4.79,kids,active
+S00626,2023-12-11 02:28:07,Other,standard,4.19,electronics,active
+S00627,2023-11-17 18:14:31,Yekaterinburg,basic,4.27,home,active
+S00628,2022-06-21 08:33:05,Other,basic,4.38,home,active
+S00629,2024-02-05 16:02:15,Yekaterinburg,standard,3.99,home,active
+S00630,2023-10-15 05:26:17,Kazan,basic,4.05,beauty,active
+S00631,2022-08-17 13:22:23,Yekaterinburg,basic,5.0,electronics,active
+S00632,2022-10-15 06:30:44,Kazan,basic,4.76,sports,active
+S00633,2023-09-29 10:24:16,Moscow,standard,4.54,kids,active
+S00634,2022-12-03 10:23:18,Kazan,basic,4.84,auto,active
+S00635,2023-09-21 23:45:21,Yekaterinburg,basic,4.26,beauty,paused
+S00636,2023-05-15 15:40:43,Kazan,basic,4.6,sports,active
+S00637,2023-10-05 12:34:14,Other,basic,5.0,fashion,active
+S00638,2023-10-24 06:25:05,Kazan,basic,4.54,beauty,active
+S00639,2022-08-11 10:23:52,Kazan,standard,4.4,electronics,paused
+S00640,2022-07-03 10:17:12,Moscow,basic,3.94,electronics,active
+S00641,2023-06-22 10:10:33,Novosibirsk,standard,4.07,electronics,active
+S00642,2022-08-10 07:47:15,Moscow,basic,4.27,fashion,active
+S00643,2023-11-01 03:22:52,Novosibirsk,premium,4.26,fashion,active
+S00644,2024-08-15 21:28:56,Novosibirsk,basic,4.22,home,active
+S00645,2024-02-27 01:25:52,Other,basic,4.77,fashion,active
+S00646,2022-11-21 23:57:50,Kazan,basic,4.43,kids,paused
+S00647,2024-10-24 14:50:25,Yekaterinburg,basic,4.35,auto,paused
+S00648,2024-03-18 04:22:35,Other,standard,4.52,home,active
+S00649,2022-08-30 10:35:42,Saint Petersburg,standard,4.37,fashion,active
+S00650,2022-12-26 13:38:07,Yekaterinburg,basic,4.48,auto,active
+S00521,2024-09-30 10:48:34,Saint Petersburg,basic,4.22,home,active
+S00569,2022-01-18 00:37:59,Kazan,basic,4.52,electronics,active
+S00635,2023-09-21 23:45:21,Yekaterinburg,basic,4.26,beauty,paused
+S00558,2023-10-10 02:07:10,Novosibirsk,standard,5.0,beauty,active
+S00173,2024-01-25 04:20:14,Yekaterinburg,standard,3.91,sports,active
